@@ -27,3 +27,11 @@ This project uses Machine Learning to identify meat freshness through image-base
 
 ## 👩‍💻 Developed By
 Saniya Mirza
+## 📸 Project Screenshots
+
+### 1. Project Screenshot
+
+![Screenshot 1](screenshots/Screenshot%202026-12-29%20103803.png)
+
+![Screenshot 2](screenshots/Screenshot%202026-12-29%20103831.png)
+![Screenshot 3](screenshots/Screenshot%202026-12-29%20103909.png)
